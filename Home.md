@@ -1,1 +1,1 @@
-Welcome to the py-generic-project wiki!
+* [Packaging Software](https://github.com/Springerle/py-generic-project/wiki/PackagingSoftware)
