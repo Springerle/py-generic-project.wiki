@@ -9,12 +9,19 @@
 * http://cx-freeze.sourceforge.net/
 * https://github.com/schmir/bbfreeze (unmaintained, 2014)
 * https://github.com/Deepwalker/pundler (Py3 only?)
+* https://github.com/ask/bundle (meta-packages)
 
-### virtualenv Management
+### virtualenv Management / Bundling
 * https://github.com/PolicyStat/terrarium
+* https://github.com/dstrctrng/puddle
+* https://github.com/zeha/pbundler
 * https://github.com/playpauseandstop/bootstrapper
 * https://github.com/henriquebastos/virtualenv-bootstrap
 * https://github.com/generalov/virtualenv-setup
+* https://github.com/clemesha-ooi/nimbus-web-portal-env
+  * http://thraxil.org/users/anders/posts/2009/06/12/Django-Deployment-with-virtualenv-and-pip/
+* https://github.com/brutasse-archive/fab-bundle
+* https://github.com/k4ml/pipz
 
 ### POSIX
 * https://github.com/spotify/dh-virtualenv (DEB)
