@@ -17,7 +17,8 @@
   * https://gist.github.com/vsajip/5276787
 * https://bitbucket.org/dholth/pyzaa
 * https://bitbucket.org/pypa/pylauncher/ (for Windows)
-
+  * https://bitbucket.org/vinay.sajip/pylauncher (actively maintained)
+  * https://bitbucket.org/vinay.sajip/pylauncher/downloads
 
 ### virtualenv Management / Bundling
 * https://github.com/Yelp/venv-update
