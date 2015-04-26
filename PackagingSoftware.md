@@ -14,7 +14,7 @@
 ### Executable ZIPs
 * https://github.com/pantsbuild/pex
 * https://pypi.python.org/pypi/pyzzer
-  * https://gist.github.com/vsajip/5276787
+  * https://bitbucket.org/vinay.sajip/pyzzer
 * https://bitbucket.org/dholth/pyzaa
 * https://bitbucket.org/pypa/pylauncher/ (for Windows)
   * https://bitbucket.org/vinay.sajip/pylauncher (actively maintained)
