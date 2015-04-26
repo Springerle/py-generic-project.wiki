@@ -11,7 +11,16 @@
 * https://github.com/Deepwalker/pundler (Py3 only?)
 * https://github.com/ask/bundle (meta-packages)
 
+### Executable ZIPs
+* https://github.com/pantsbuild/pex
+* https://pypi.python.org/pypi/pyzzer
+  * https://gist.github.com/vsajip/5276787
+* https://bitbucket.org/dholth/pyzaa
+* https://bitbucket.org/pypa/pylauncher/ (for Windows)
+
+
 ### virtualenv Management / Bundling
+* https://github.com/Yelp/venv-update
 * https://github.com/PolicyStat/terrarium
 * https://github.com/dstrctrng/puddle
 * https://github.com/zeha/pbundler
@@ -28,6 +37,7 @@
 * https://github.com/saschpe/py2pack (DEB + RPM)
 * https://github.com/jamescasbon/pypackage (DEB + RPM)
 * https://wiki.python.org/moin/Freeze
+* http://platter.pocoo.org/ – Self-contained tarballs with an installer.
 
 ### OSX
 * https://pythonhosted.org/py2app/
